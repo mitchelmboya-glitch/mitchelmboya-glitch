@@ -17,13 +17,23 @@ My work focuses on using technology to address systemic barriers affecting under
 - Technology and human rights
 - Secure digital access in restricted environments
 
-### Current Innovation
+### Current Innovation: HAKI by YOLARA
 
-**HAKI by YOLARA**
+**HAKI** is a live digital justice platform developed by YOLARA to support people navigating Kenya's criminal justice system.
 
-HAKI is a digital justice initiative designed to connect people navigating the criminal justice system with pro bono legal assistance.
+The production platform currently provides:
+- Client registration, sign-in and requests for legal assistance.
+- Private supporting-document uploads, case timelines and client–advocate communication.
+- Advocate workspaces for case and document review, hearings, consultations and progress updates.
+- Administrative case assignment and role-audit workflows.
+- A separate, access-controlled DPO governance area.
 
-My ongoing work explores how responsible AI, secure digital infrastructure and accessible technology can strengthen legal assistance while protecting individual rights, privacy and confidentiality.
+HAKI is being developed with a human-supervised approach to responsible AI. **External AI analysis and live OCR/document processing remain disabled** while technical testing and privacy and governance approvals are completed. I am working on a privacy-preserving workflow in which document text is reviewed by an advocate and pseudonymised before any authorised AI analysis.
+
+YOLARA is also exploring the feasibility of secure digital access to legal assistance in custodial settings; this is not yet an operational prison deployment.
+
+**Explore HAKI:** [haki.yolara.org](https://haki.yolara.org)  
+**Public project overview:** [yolara254/haki-project](https://github.com/yolara254/haki-project)
 
 ### About My Work
 
@@ -35,5 +45,6 @@ I believe technology should strengthen human capacity, expand access to essentia
 
 - **YOLARA:** [https://www.yolara.org](https://www.yolara.org)
 - **HAKI:** [https://haki.yolara.org](https://haki.yolara.org)
+- **HAKI public repository:** [https://github.com/yolara254/haki-project](https://github.com/yolara254/haki-project)
 
 **Location:** Kenya

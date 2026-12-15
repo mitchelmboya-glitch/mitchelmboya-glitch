@@ -28,36 +28,45 @@ The platform brings together three connected capabilities:
 
 These are connected parts of one justice infrastructure: helping people reach legal assistance, extending that access into custodial settings and strengthening the work of advocates.
 
-## HAKI's two-stage intelligence architecture
+## HAKI's Six-Agent, Two-Stage AI Architecture
 
-HAKI separates preliminary understanding of a potential matter from full case intelligence after an advocate accepts representation.
+HAKI uses six specialised AI agents across two distinct stages of legal assistance. The first agent conducts preliminary case assessment, producing an initial case summary and advocate brief from the information and documents submitted. The remaining five agents undertake detailed case intelligence and analysis during full case processing.
 
-### Stage 1 — Preliminary Case Assessment
+### Stage 1 — AI-Powered Preliminary Case Assessment: One Agent
 
-When a person submits an authorised legal-assistance request and uploads documents, HAKI securely stores the originals and begins trusted extraction, OCR and privacy preparation.
+When a person submits an authorised legal-assistance request and uploads documents, HAKI securely stores the original documents and begins document extraction, OCR and privacy preparation.
 
-The **Case Intake and Assessment Agent** prepares an evidence-linked brief explaining what the matter is about: parties, allegations, procedural history, important dates, urgent issues, missing information and questions requiring clarification. Every factual statement links to the uploaded document and page or passage.
+The **Case Intake and Assessment Agent** is the first of HAKI's six AI agents. It conducts an initial assessment of the matter, helping establish its nature, subject matter, procedural position, urgency and immediate legal concerns.
 
-Sensitive information is protected before external AI processing. The preliminary assessment uses task-scoped pseudonymised content that has passed privacy validation. A separate protected server-side service reconstructs identities before the brief reaches the advocate. The advocate sees actual names and identities, not pseudonyms.
+The agent analyses the submitted information and prepares an evidence-linked preliminary case summary and advocate brief. The brief identifies the parties, allegations or charges, procedural history, important dates, urgent issues, available evidence, missing information and questions requiring clarification. Each factual statement links back to the relevant uploaded document, page or passage.
 
-The advocate reviews the brief and decides whether to accept representation, request further information, decline or refer the matter. Urgent issues are surfaced immediately.
+Before external AI processing, HAKI applies task-scoped pseudonymisation to sensitive information. Identifying details are replaced with pseudonymous references, while the original documents remain unchanged and the identity mapping is held separately in a protected server-side vault. Privacy validation takes place before the pseudonymised material proceeds to external AI processing. A separate authorised server-side process reconstructs identities after processing, so the advocate receives the preliminary brief with actual names and identities rather than pseudonyms.
 
-### Stage 2 — Full Case Processing
+The preliminary assessment provides the advocate with an organised understanding of the matter, its urgency and the issues requiring attention. It supports initial legal evaluation, identification of immediate procedural concerns and determination of the appropriate next steps.
 
-After accepting representation, the advocate initiates detailed analysis through a dedicated **Full Case Processing** control in the advocate workspace.
+### Stage 2 — Full AI Case Processing: Five Agents
 
-HAKI prepares case-scoped pseudonymisation and presents a privacy review. The advocate checks and approves or corrects the proposed pseudonymisation before external analytical processing begins.
+Following the initial assessment and acceptance of representation, HAKI moves into detailed case intelligence. The advocate initiates this stage through the dedicated **Full Case Processing** control in the advocate workspace.
 
-Five specialised agents then analyse the approved pseudonymised material:
-1. Document Intelligence Agent.
-2. Evidence Analyst Agent.
-3. Chronology and Contradiction Agent.
-4. Kenyan Legal Research Agent.
-5. Adversarial Review Agent.
+HAKI prepares case-scoped pseudonymisation and presents a privacy review. The advocate checks and approves or corrects the proposed pseudonymisation before external AI analytical processing begins.
 
-The Intelligence Orchestrator coordinates their work. Independent Verification and Quality Control check source references, quotations, dates, legal citations and completeness. After those checks, HAKI automatically reconstructs identities before findings reach the advocate-facing Evidence Ledger and workspace.
+Five specialised AI agents then work on the approved pseudonymised case material:
 
-**Pseudonyms protect identities during AI processing. Advocates work with real names and identities, not pseudonym-only reports.**
+1. **Document Intelligence Agent** — examines case documents and extracts relevant information.
+2. **Evidence Analyst Agent** — analyses the evidence, its relevance and its relationship to the issues in the case.
+3. **Chronology and Contradiction Agent** — builds the case timeline and identifies inconsistencies, gaps and conflicting accounts.
+4. **Kenyan Legal Research Agent** — researches relevant Kenyan legislation, case law and legal principles.
+5. **Adversarial Review Agent** — critically examines the developing case analysis, identifying weaknesses, alternative interpretations and issues requiring further investigation.
+
+The **AI Intelligence Orchestrator** coordinates the five agents and their tasks. Independent Verification and Quality Control processes check source references, quotations, dates, legal citations and completeness. After those checks, HAKI automatically reconstructs identities before the findings reach the advocate-facing Evidence Ledger and workspace.
+
+### Six Agents. Two Stages. One Connected Legal Intelligence Workflow.
+
+The first agent conducts preliminary case assessment, giving the advocate an organised summary and brief of the matter. The other five undertake detailed case intelligence after representation has been accepted.
+
+**The first agent establishes an understanding of the matter. The other five deepen that understanding through full case analysis.**
+
+Pseudonyms protect identities during AI processing. Advocates work with real names and identities, not pseudonym-only reports.
 
 ## Privacy-preserving AI and professional accountability
 

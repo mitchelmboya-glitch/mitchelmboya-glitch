@@ -4,36 +4,58 @@
 
 I am a Kenyan advocate and public-interest technology builder working on **responsible AI and privacy-preserving infrastructure for access to justice**.
 
-My work brings legal practice and technology development together. Through **YOLARA (Young Offenders Legal Aid and Reform Advocacy)**, I lead the development of digital systems that address practical barriers to legal assistance and strengthen the capacity of advocates serving people navigating the criminal justice system.
+Through **YOLARA (Young Offenders Legal Aid and Reform Advocacy)**, I lead the development of digital systems that address practical barriers to legal assistance and strengthen the capacity of advocates serving people navigating the criminal justice system.
 
-I approach technology as infrastructure: it must work within real institutional conditions, protect the people whose information it handles, and strengthen—not displace—human judgement and accountability.
+My work brings legal practice and technology development together. I approach technology as public-interest infrastructure: it operates within real institutional conditions, protects the people whose information it handles, and strengthens human judgement and accountability.
 
 ## Current work: HAKI by YOLARA
 
-**HAKI** is an integrated digital justice platform connecting people seeking legal assistance with advocates and secure case-management workflows. The digital legal-assistance and case-management platform is operational.
+**HAKI** is an integrated digital justice platform connecting people seeking legal assistance with advocates and secure case-management workflows. Its digital legal-assistance and case-management platform is operational. Custodial access and advocate-facing legal intelligence are active development workstreams.
 
-My technical and product leadership focuses on connecting three parts of the system:
+My product and technical leadership connects three parts of the system:
 
-1. **Digital justice infrastructure** — secure access to legal assistance, case intake, case records and advocate workflows.
-2. **Legal intelligence infrastructure** — the development of an advocate-facing Evidence Intelligence Engine for document intelligence, evidence organisation, chronology and contradiction analysis, Kenyan legal research and adversarial review.
-3. **Trust and privacy infrastructure** — pseudonymisation, identity separation, role- and case-based access, evidence traceability and human oversight.
+1. **Digital justice infrastructure** — legal-assistance access, case intake, case records and advocate workflows.
+2. **Custodial access infrastructure** — exploration and feasibility testing of HAKI kiosks as a controlled route into the same digital legal-assistance service in prisons and correctional facilities. Feasibility testing has started at Nairobi Industrial Area Remand Prison.
+3. **Legal intelligence and trust infrastructure** — evidence-grounded analysis, privacy-preserving processing, identity separation, source traceability and advocate oversight.
 
-### Privacy-preserving AI
+## The two-stage HAKI intelligence architecture
 
-A central design question in HAKI is how legal information can be analysed without routinely exposing the identities of the people involved.
+HAKI separates preliminary case assessment from full case intelligence.
 
-The architecture uses **pseudonymisation and identity separation**: direct identifiers are replaced with task-appropriate references, such as `CLIENT_001`, while the identity mapping is protected separately. This creates a controlled boundary between identifiable case records and information used in authorised analytical workflows.
+### Stage 1: Preliminary Case Assessment
 
-The wider design connects this privacy model with source-linked evidence analysis, access controls and advocate review. The aim is legal intelligence that is useful in practice while preserving confidentiality, evidential integrity and professional accountability.
+An authorised document upload starts secure intake, extraction, OCR and privacy preparation. The Case Intake and Assessment Agent prepares an evidence-linked brief covering the nature of the matter, parties, allegations, procedural history, dates, urgency, missing information and questions requiring clarification.
 
-### Building for real-world justice environments
+The preliminary assessment uses task-scoped pseudonymised content for AI processing. A protected server-side service reconstructs identities before the brief reaches the authorised advocate. The advocate sees real names and source-linked information and decides whether to accept representation, request more information, decline or refer the matter.
 
-HAKI also connects digital legal-assistance workflows with work on secure access in custodial settings. YOLARA is assessing a controlled kiosk model focused on Nairobi Industrial Area Prison. This work is at the feasibility and institutional-engagement stage and considers restricted sessions, document scanning, device security, confidentiality and institutional procedures.
+### Stage 2: Full Case Processing
+
+After accepting representation, the advocate initiates full analysis through a dedicated **Full Case Processing** control in the advocate workspace.
+
+HAKI prepares case-scoped pseudonymisation and presents a review for advocate approval or correction before external analytical processing begins. Five specialised agents then perform document intelligence, evidence analysis, chronology and contradiction analysis, Kenyan legal research and adversarial review.
+
+Deterministic verification and quality-control services examine the results. HAKI automatically reconstructs identities after analysis and verification, before findings reach the advocate-facing Evidence Ledger and workspace.
+
+**Pseudonyms protect identities during AI processing; advocates receive identity-resolved findings and work with real names.**
+
+## Privacy-preserving AI
+
+A central design question in HAKI is how sensitive legal information receives meaningful analysis without unnecessary exposure of identifiable information.
+
+The architecture separates original records, trusted extraction, identifier detection, case-scoped pseudonymisation, analytical processing and the protected identity-mapping vault. Analytical agents and external model providers do not access the mapping vault. Identity reconstruction takes place through a separate, permission-controlled server-side service before findings are presented to an authorised advocate.
+
+Pseudonymisation reduces exposure; it does not equal anonymisation. Contextual re-identification risk, source traceability, least-privilege access and human review remain central design requirements.
+
+## Building for real-world justice environments
+
+HAKI responds to practical barriers faced by people seeking legal assistance and by grassroots legal-aid organisations. Digital access reduces avoidable journeys. Custodial kiosk feasibility work explores access for people without personal devices or unrestricted internet. Legal intelligence extends the capacity of small advocate teams handling document-intensive matters.
+
+The kiosk work remains at feasibility and institutional-engagement stage. AI legal-intelligence capabilities remain in development. The public project documentation distinguishes operational platform functions from work under development.
 
 ## Technical interests
 
 - Responsible AI and human-centred system design
-- Privacy engineering, pseudonymisation and identity separation
+- Privacy engineering, pseudonymisation and controlled identity reconstruction
 - Evidence-grounded legal intelligence and source traceability
 - Digital justice and public-interest infrastructure
 - Data protection, digital rights and technology governance
@@ -42,19 +64,16 @@ HAKI also connects digital legal-assistance workflows with work on secure access
 
 ## Selected public work
 
-The HAKI project repository documents the architecture, technical direction and public-interest rationale behind the work:
-
 - [HAKI project repository](https://github.com/yolara254/haki-project)
+- [HAKI reference architecture](https://github.com/yolara254/haki-project/blob/main/docs/HAKI-REFERENCE-ARCHITECTURE.md)
 - [Public-interest technology thesis](https://github.com/yolara254/haki-project/blob/main/docs/PUBLIC-INTEREST-TECHNOLOGY-THESIS.md)
-- [Reference architecture](https://github.com/yolara254/haki-project/blob/main/docs/HAKI-REFERENCE-ARCHITECTURE.md)
 - [Privacy-preserving AI](https://github.com/yolara254/haki-project/blob/main/docs/PRIVACY-PRESERVING-AI.md)
-- [Responsible AI principles](https://github.com/yolara254/haki-project/blob/main/docs/RESPONSIBLE-AI-PRINCIPLES.md)
-- [Evidence Intelligence Engine](https://github.com/yolara254/haki-project/tree/main/docs/evidence-intelligence)
+- [Agent specifications](https://github.com/yolara254/haki-project/blob/main/docs/agents/AGENT-SPECIFICATIONS.md)
 - [Platform status](https://github.com/yolara254/haki-project/blob/main/docs/PLATFORM-STATUS.md)
 
 ## About
 
-I am interested in building practical, rights-respecting technology that responds to structural barriers—not simply digitising existing processes. My work is grounded in legal practice, public-interest innovation and the belief that access to justice depends not only on rights being recognised, but on people having meaningful ways to exercise them.
+I build practical, rights-respecting technology that responds to structural barriers, not simply digitised versions of existing processes. My work is grounded in legal practice, public-interest innovation and the belief that access to justice depends on people having meaningful ways to exercise their rights.
 
 **YOLARA:** [yolara.org](https://www.yolara.org)  
 **HAKI:** [haki.yolara.org](https://haki.yolara.org)

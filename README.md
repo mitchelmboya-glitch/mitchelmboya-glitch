@@ -2,75 +2,61 @@
 
 **Founder & CEO | Digital Justice Innovation | Public-Interest Technology**
 
-I am a Kenyan advocate and technology innovator working at the intersection of access to justice, digital rights, responsible artificial intelligence and privacy-preserving technology.
+I am a Kenyan advocate and public-interest technology builder working on **responsible AI and privacy-preserving infrastructure for access to justice**.
 
-As Founder and CEO of **YOLARA (Young Offenders Legal Aid and Reform Advocacy)**, I lead the design and development of digital solutions that address barriers to accessing legal assistance, particularly for underserved communities and people navigating the criminal justice system.
+My work brings legal practice and technology development together. Through **YOLARA (Young Offenders Legal Aid and Reform Advocacy)**, I lead the development of digital systems that address practical barriers to legal assistance and strengthen the capacity of advocates serving people navigating the criminal justice system.
 
-My work brings together legal expertise, technology development, human rights and institutional engagement to explore how secure, accessible and responsible digital systems can strengthen access to justice.
+I approach technology as infrastructure: it must work within real institutional conditions, protect the people whose information it handles, and strengthen—not displace—human judgement and accountability.
 
-### Areas of Focus
+## Current work: HAKI by YOLARA
 
-- Digital access to justice
-- Responsible and human-centred artificial intelligence
-- Privacy-preserving technology and pseudonymisation
-- Digital rights and data protection
-- Technology, human rights and institutional innovation
-- Secure digital access in restricted environments
+**HAKI** is an integrated digital justice platform connecting people seeking legal assistance with advocates and secure case-management workflows. The digital legal-assistance and case-management platform is operational.
 
-### Current Innovation: HAKI by YOLARA
+My technical and product leadership focuses on connecting three parts of the system:
 
-**HAKI** is an operational digital justice platform developed by YOLARA to support people navigating Kenya's criminal justice system by connecting them with legal assistance and providing secure digital tools for managing their legal matters.
+1. **Digital justice infrastructure** — secure access to legal assistance, case intake, case records and advocate workflows.
+2. **Legal intelligence infrastructure** — the development of an advocate-facing Evidence Intelligence Engine for document intelligence, evidence organisation, chronology and contradiction analysis, Kenyan legal research and adversarial review.
+3. **Trust and privacy infrastructure** — pseudonymisation, identity separation, role- and case-based access, evidence traceability and human oversight.
 
-The production platform currently provides:
+### Privacy-preserving AI
 
-- **Client access and legal assistance intake:** Client registration, secure sign-in and requests for legal assistance.
-- **Digital case management:** Private supporting-document uploads, case timelines and client–advocate communication.
-- **Advocate workspace:** Centralised case and document review, hearing management, consultations and progress updates.
-- **Administrative management:** Case assignment, role-based access controls and audit workflows.
-- **Data protection governance:** A separate, access-controlled Data Protection Officer (DPO) governance area.
+A central design question in HAKI is how legal information can be analysed without routinely exposing the identities of the people involved.
 
-### AI-Assisted Legal Document Intelligence and Workflow Automation
+The architecture uses **pseudonymisation and identity separation**: direct identifiers are replaced with task-appropriate references, such as `CLIENT_001`, while the identity mapping is protected separately. This creates a controlled boundary between identifiable case records and information used in authorised analytical workflows.
 
-HAKI is developing AI-assisted capabilities designed to reduce the administrative burden on legal advocates, improve the efficiency of legal document handling and create more time for substantive legal work.
+The wider design connects this privacy model with source-linked evidence analysis, access controls and advocate review. The aim is legal intelligence that is useful in practice while preserving confidentiality, evidential integrity and professional accountability.
 
-These capabilities include:
+### Building for real-world justice environments
 
-- **Document intelligence and OCR:** Extracting text from scanned legal documents and supporting the conversion of unstructured case documents into searchable information.
-- **Case information extraction:** Identifying and organising relevant information from legal documents to help advocates understand and review case materials more efficiently.
-- **Case summarisation:** Supporting the preparation of structured summaries of lengthy documents and case materials, reducing time spent on repetitive reading and information organisation.
-- **Privacy-preserving pseudonymisation:** Removing or replacing personally identifiable information before authorised AI-assisted analysis, helping protect client confidentiality.
-- **AI-assisted case preparation:** Exploring how extracted and organised case information can support advocates in reviewing matters and preparing for consultations and court proceedings.
+HAKI also connects digital legal-assistance workflows with work on secure access in custodial settings. YOLARA is assessing a controlled kiosk model focused on Nairobi Industrial Area Prison. This work is at the feasibility and institutional-engagement stage and considers restricted sessions, document scanning, device security, confidentiality and institutional procedures.
 
-These capabilities are intended to reduce time spent on repetitive document-handling and administrative tasks, allowing advocates to dedicate more time to legal analysis, client engagement, representation and case strategy.
+## Technical interests
 
-HAKI follows a human-supervised approach: AI is intended to support advocates, not replace professional legal judgement. AI-assisted document intelligence and external AI processing are undergoing development and validation, with privacy, security and governance safeguards guiding their implementation.
+- Responsible AI and human-centred system design
+- Privacy engineering, pseudonymisation and identity separation
+- Evidence-grounded legal intelligence and source traceability
+- Digital justice and public-interest infrastructure
+- Data protection, digital rights and technology governance
+- Secure systems for resource-constrained and restricted environments
+- Translating legal and institutional requirements into working technology
 
-### HAKI in Custodial Settings: Exploring Secure Digital Access to Justice
+## Selected public work
 
-YOLARA is exploring how HAKI can be adapted for use in custodial environments, with a particular focus on a secure, controlled-access **prison kiosk model**.
+The HAKI project repository documents the architecture, technical direction and public-interest rationale behind the work:
 
-This work involves assessing the technical architecture, hardware, information security, operational requirements and institutional arrangements necessary to enable people in custody to access legal assistance through a restricted digital environment.
+- [HAKI project repository](https://github.com/yolara254/haki-project)
+- [Public-interest technology thesis](https://github.com/yolara254/haki-project/blob/main/docs/PUBLIC-INTEREST-TECHNOLOGY-THESIS.md)
+- [Reference architecture](https://github.com/yolara254/haki-project/blob/main/docs/HAKI-REFERENCE-ARCHITECTURE.md)
+- [Privacy-preserving AI](https://github.com/yolara254/haki-project/blob/main/docs/PRIVACY-PRESERVING-AI.md)
+- [Responsible AI principles](https://github.com/yolara254/haki-project/blob/main/docs/RESPONSIBLE-AI-PRINCIPLES.md)
+- [Evidence Intelligence Engine](https://github.com/yolara254/haki-project/tree/main/docs/evidence-intelligence)
+- [Platform status](https://github.com/yolara254/haki-project/blob/main/docs/PLATFORM-STATUS.md)
 
-As part of this work, YOLARA has taken on **10 cases involving individuals held at Nairobi Industrial Area Remand Prison**. This practical engagement is informing our understanding of the legal assistance needs of people in custody and the requirements for developing an effective digital access model.
+## About
 
-The prison kiosk solution remains at the feasibility, design and institutional-engagement stage. Although HAKI is operational as a digital platform and YOLARA has undertaken casework involving individuals at Industrial Area Remand Prison, the kiosk-based system has not yet been deployed as an operational prison service.
+I am interested in building practical, rights-respecting technology that responds to structural barriers—not simply digitising existing processes. My work is grounded in legal practice, public-interest innovation and the belief that access to justice depends not only on rights being recognised, but on people having meaningful ways to exercise them.
 
-**Explore HAKI:** https://haki.yolara.org/
-
-**Public project overview:** https://github.com/yolara254/haki-project
-
-### About My Work
-
-I am interested in building practical, scalable and rights-respecting public-interest technology that addresses systemic challenges and expands access to essential services.
-
-My broader interests include responsible AI governance, privacy-by-design, digital justice infrastructure and the application of emerging technologies in environments where access to information and essential services is constrained.
-
-I believe technology should strengthen human capacity, expand access to justice and protect the dignity, rights and privacy of the people it serves.
-
-### Links
-
-- **YOLARA:** https://www.yolara.org
-- **HAKI:** https://haki.yolara.org
-- **HAKI public repository:** https://github.com/yolara254/haki-project
+**YOLARA:** [yolara.org](https://www.yolara.org)  
+**HAKI:** [haki.yolara.org](https://haki.yolara.org)
 
 **Location:** Kenya

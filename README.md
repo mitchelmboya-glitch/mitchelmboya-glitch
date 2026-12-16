@@ -45,39 +45,37 @@ This work remains at the feasibility and institutional-engagement stage. It is f
 
 ### AI-Powered Legal Intelligence
 
-Alongside the digital application and custodial access work, HAKI is developing an AI-powered legal intelligence capability to support advocates with detailed case processing. Its architecture uses five specialised AI agents, coordinated through an AI Intelligence Orchestrator, with advocate review and approval before AI analysis begins.
+Alongside the digital application and custodial access work, HAKI is developing an AI-powered legal intelligence capability to help advocates manage and analyse document-intensive criminal cases. The system uses one GPT-powered Legal Intelligence Engine to carry out five specialised analytical functions through a coordinated sequence of controlled tasks. This preserves the depth of specialist analysis without requiring five separate AI agents.
 
-### HAKI's Five-Agent Legal Intelligence Architecture
+### HAKI's GPT-Powered Legal Intelligence Engine
 
-HAKI's five specialised AI agents support detailed case intelligence after an advocate has reviewed the matter and authorised it for AI processing. AI analysis does not replace the advocate's initial review or professional judgment.
+AI processing begins only after an advocate has reviewed the matter, authorised detailed processing and approved the privacy-protected material. The advocate remains responsible for legal judgment, interpretation and decisions throughout the workflow.
 
 #### Advocate Review and Privacy Approval
 
-When a person submits a legal-assistance request and uploads documents, HAKI securely stores the original documents unchanged. An advocate first reviews the request and the original material, assesses the matter and determines whether it should proceed to detailed AI-assisted case processing.
+When a person submits a legal-assistance request and uploads documents, HAKI securely stores the original documents unchanged. An advocate first reviews the request and original material, assesses the matter and determines whether it should proceed to detailed AI-assisted case processing.
 
-Once the advocate authorises detailed processing, HAKI uses document-processing services—not an AI agent—to extract text from digital files and OCR to read scanned pages. This step makes the contents searchable and machine-readable; it does not itself perform legal analysis. The original documents remain securely stored and unchanged.
+Once the advocate authorises detailed processing, HAKI extracts text from digital documents and uses OCR to read scanned pages. This makes the contents searchable and machine-readable while preserving references to the source documents and pages.
 
 A dedicated server-side privacy pipeline identifies personal and sensitive information in the extracted text and replaces it with consistent, case-specific pseudonymous references. The relationship between each reference and the real identity is stored separately in a protected server-side vault. HAKI validates the pseudonymised material and presents it to the advocate, who checks the replacements and any remaining contextual clues, corrects issues and explicitly approves the material for AI processing. If validation or advocate approval is incomplete, external AI processing does not proceed.
 
-The five AI agents receive the approved pseudonymised text and the document/page references needed to ground their analysis. They do not receive the original identifiable files or access to the identity-mapping vault. The original records remain the authoritative evidence, available to the advocate through HAKI's controlled access and source-reference workflow.
+The GPT-powered Legal Intelligence Engine receives the approved pseudonymised text and controlled document and page references needed to ground its analysis. It does not receive the identity-mapping vault. The original records remain the authoritative evidence and are available to the advocate through HAKI's controlled access and source-reference workflow.
 
-#### AI-Assisted Full Case Processing: Five Agents
+#### Five Specialised Analytical Functions
 
-After the advocate has approved the pseudonymised material, HAKI moves into detailed case intelligence. The advocate initiates this stage through the dedicated **Full Case Processing** control in the advocate workspace.
+The Legal Intelligence Engine performs five distinct functions through separate, coordinated processing tasks. The same underlying GPT model works across these tasks, using structured outputs and the relevant case context:
 
-Five specialised AI agents then work on the approved pseudonymised text and its controlled document references:
+1. **Document Intelligence** — classifies documents, identifies their purpose and structure, organises relevant information, and locates important passages in the extracted, pseudonymised text.
+2. **Evidence Analysis** — examines evidence, its relevance and its relationship to the issues in the case, while identifying evidentiary gaps and matters requiring further examination.
+3. **Chronology and Contradiction Analysis** — constructs the case timeline and identifies inconsistencies, gaps, conflicting accounts and events requiring clarification.
+4. **Kenyan Legal Research** — researches relevant Kenyan legislation, case law and legal principles using appropriate legal sources, with references for the advocate to inspect.
+5. **Adversarial Review** — critically examines the developing case analysis, tests arguments, identifies weaknesses and alternative interpretations, and highlights issues requiring further investigation.
 
-1. **Document Intelligence Agent** — analyses the extracted, pseudonymised text to classify documents, identify their purpose and structure, organise relevant information, and locate important passages.
-2. **Evidence Analyst Agent** — analyses the evidence, its relevance and its relationship to the issues in the case.
-3. **Chronology and Contradiction Agent** — builds the case timeline and identifies inconsistencies, gaps and conflicting accounts.
-4. **Kenyan Legal Research Agent** — researches relevant Kenyan legislation, case law and legal principles.
-5. **Adversarial Review Agent** — critically examines the developing case analysis, identifying weaknesses, alternative interpretations and issues requiring further investigation.
+The **AI Intelligence Orchestrator** coordinates the sequence of tasks, manages the structured outputs and carries relevant findings between analytical stages. Independent Verification and Quality Control processes check source references, quotations, dates, legal citations and completeness. Findings are linked back to the original records through controlled source references. A separate, permission-controlled server-side service reconstructs identities before the authorised advocate reviews the results in the Evidence Ledger and workspace.
 
-The **AI Intelligence Orchestrator** coordinates the five agents and their tasks. Independent Verification and Quality Control processes check source references, quotations, dates, legal citations and completeness. After those checks, HAKI automatically reconstructs identities before the findings reach the advocate-facing Evidence Ledger and workspace.
+##### One GPT Engine. Five Specialised Functions. One Advocate-Led Workflow.
 
-##### Five Specialised Agents. One Advocate-Led Workflow.
-
-The advocate establishes the legal context, reviews and approves the privacy-protected material, and directs the use of AI-assisted analysis. The five specialised agents deepen the advocate's understanding of the evidence, chronology, applicable Kenyan law and potential weaknesses in the case.
+The five functions provide distinct forms of analysis without requiring five independent AI agents. The advocate establishes the legal context, authorises processing, approves the pseudonymised material and evaluates the resulting analysis. GPT assists with document understanding, evidence analysis, chronology, legal research and adversarial review; it does not replace professional judgment.
 
 Pseudonyms protect identities during AI processing. Authorised advocates work with the original case records and controlled source references, not pseudonym-only reports.
 

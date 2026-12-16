@@ -67,7 +67,7 @@ After the advocate has approved the pseudonymised material, HAKI moves into deta
 
 Five specialised AI agents then work on the approved pseudonymised text and its controlled document references:
 
-1. **Document Intelligence Agent** — analyses the extracted, pseudonymised text to classify documents, identify their purpose and structure, organise relevant information, and locate important passages. It does not receive or independently open the original identifiable files. Text extraction and OCR happen earlier in HAKI's document-processing pipeline; this agent adds contextual understanding to that extracted content.
+1. **Document Intelligence Agent** — analyses the extracted, pseudonymised text to classify documents, identify their purpose and structure, organise relevant information, and locate important passages.
 2. **Evidence Analyst Agent** — analyses the evidence, its relevance and its relationship to the issues in the case.
 3. **Chronology and Contradiction Agent** — builds the case timeline and identifies inconsistencies, gaps and conflicting accounts.
 4. **Kenyan Legal Research Agent** — researches relevant Kenyan legislation, case law and legal principles.

@@ -35,7 +35,7 @@ The technical feasibility work includes:
 - A managed Windows 11 Pro kiosk environment.
 - A touchscreen interface with a locked-down browser.
 - Controlled document scanning and secure document submission.
-- A local scanner integration service.
+- A local **.NET 8 Scanner Bridge service** that connects the kiosk to the document scanner and manages controlled document capture.
 - Session isolation, inactivity handling and secure session termination.
 - Confidentiality, accessibility, connectivity and institutional requirements.
 

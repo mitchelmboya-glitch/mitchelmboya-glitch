@@ -18,21 +18,40 @@ My work with YOLARA responds to both sides of this challenge: making legal assis
 
 ## Current work: HAKI by YOLARA
 
-**HAKI** is an integrated digital justice platform connecting people seeking legal assistance with advocates and secure case-management workflows. Its digital legal-assistance and case-management platform is operational. Custodial access and advocate-facing legal intelligence are active development workstreams.
+**HAKI** is a digital justice application developed by YOLARA to connect people navigating the criminal justice system with legal assistance and to strengthen how advocates manage and prepare cases.
 
-The platform brings together three connected capabilities:
+Available at [haki.yolara.org](https://haki.yolara.org), the application responds to a practical problem: accessing legal assistance often comes with costs that people living on low incomes cannot easily afford. A person may lack transport fare to reach an advocate's office, while someone living outside Nairobi faces additional distance and travel expenses. For a casual worker, taking a day away from work means losing income needed for food and other family essentials.
 
-1. **Digital access to legal assistance** — registration, legal-assistance requests, case intake, document submission and advocate workflows.
-2. **Custodial access infrastructure** — YOLARA has started exploring how HAKI kiosks extend the same digital legal-assistance service into prisons and correctional facilities. Feasibility testing has started at Nairobi Industrial Area Remand Prison.
-3. **Legal intelligence and trust infrastructure** — privacy-preserving document and evidence analysis, source traceability, controlled identity reconstruction and advocate oversight.
+HAKI also responds to the challenges faced by small legal-aid teams, which often lack the staff, time, financial resources and dedicated research capacity needed to manage document-intensive cases. Lengthy case files, evidence organisation, legal research and repeated prison visits place considerable demands on already stretched teams. HAKI brings digital access and structured case-management workflows together to help people reach legal assistance and equip advocates to use their limited resources more effectively.
 
-These are connected parts of one justice infrastructure: helping people reach legal assistance, extending that access into custodial settings and strengthening the work of advocates.
+### Extending HAKI into Prisons: Custodial Kiosk Feasibility
 
-## HAKI's Six-Agent, Two-Stage AI Architecture
+YOLARA is also exploring how **HAKI custodial kiosks** extend the same digital legal-assistance application into prison environments.
+
+The feasibility work at **Nairobi Industrial Area Remand Prison** examines how a secure, controlled access point could allow people in custody to interact with HAKI, submit legal-assistance requests and share relevant case documents without depending on personal devices or unrestricted internet access.
+
+The technical feasibility work includes:
+
+- A managed Windows 11 Pro kiosk environment.
+- A touchscreen interface with a locked-down browser.
+- Controlled document scanning and secure document submission.
+- A local scanner integration service.
+- Session isolation, inactivity handling and secure session termination.
+- Confidentiality, accessibility, connectivity and institutional requirements.
+
+The kiosk concept connects directly to HAKI's existing digital platform and case-management workflows. It is not a separate application; it is an additional access point designed for the realities of custodial environments.
+
+This work remains at the feasibility and institutional-engagement stage. It is focused on understanding the technical, operational and institutional requirements for extending digital legal assistance into custodial settings.
+
+### AI-Powered Legal Intelligence
+
+Alongside the digital application and custodial access work, HAKI is developing an AI-powered legal intelligence capability to support advocates with preliminary case assessment and detailed case processing. Its architecture consists of six specialised AI agents working across two stages.
+
+### HAKI's Six-Agent, Two-Stage AI Architecture
 
 HAKI uses six specialised AI agents across two distinct stages of legal assistance. The first agent conducts preliminary case assessment, producing an initial case summary and advocate brief from the information and documents submitted. The remaining five agents undertake detailed case intelligence and analysis during full case processing.
 
-### Stage 1 — AI-Powered Preliminary Case Assessment: One Agent
+#### Stage 1 — AI-Powered Preliminary Case Assessment: One Agent
 
 When a person submits an authorised legal-assistance request and uploads documents, HAKI securely stores the original documents and begins document extraction, OCR and privacy preparation.
 
@@ -44,7 +63,7 @@ Before external AI processing, HAKI applies task-scoped pseudonymisation to sens
 
 The preliminary assessment provides the advocate with an organised understanding of the matter, its urgency and the issues requiring attention. It supports initial legal evaluation, identification of immediate procedural concerns and determination of the appropriate next steps.
 
-### Stage 2 — Full AI Case Processing: Five Agents
+#### Stage 2 — Full AI Case Processing: Five Agents
 
 Following the initial assessment and acceptance of representation, HAKI moves into detailed case intelligence. The advocate initiates this stage through the dedicated **Full Case Processing** control in the advocate workspace.
 
@@ -60,7 +79,7 @@ Five specialised AI agents then work on the approved pseudonymised case material
 
 The **AI Intelligence Orchestrator** coordinates the five agents and their tasks. Independent Verification and Quality Control processes check source references, quotations, dates, legal citations and completeness. After those checks, HAKI automatically reconstructs identities before the findings reach the advocate-facing Evidence Ledger and workspace.
 
-### Six Agents. Two Stages. One Connected Legal Intelligence Workflow.
+##### Six Agents. Two Stages. One Connected Legal Intelligence Workflow.
 
 The first agent conducts preliminary case assessment, giving the advocate an organised summary and brief of the matter. The other five undertake detailed case intelligence after representation has been accepted.
 

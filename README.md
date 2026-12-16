@@ -55,19 +55,19 @@ HAKI's five specialised AI agents support detailed case intelligence after an ad
 
 When a person submits a legal-assistance request and uploads documents, HAKI securely stores the original documents unchanged. An advocate first reviews the request and the original material, assesses the matter and determines whether it should proceed to detailed AI-assisted case processing.
 
-Once the advocate authorises processing, HAKI extracts document text and identifies personal and sensitive information. A dedicated server-side privacy pipeline replaces identifying details with consistent, case-specific pseudonymous references. The original documents remain unchanged, and the identity mapping is stored separately in a protected server-side vault.
+Once the advocate authorises detailed processing, HAKI uses document-processing services—not an AI agent—to extract text from digital files and OCR to read scanned pages. This step makes the contents searchable and machine-readable; it does not itself perform legal analysis. The original documents remain securely stored and unchanged.
 
-HAKI validates the pseudonymised material and presents it to the advocate for review. The advocate checks the proposed replacements, corrects omissions or contextual risks, and explicitly approves the material before it is sent for external AI analysis. If validation or approval is incomplete, processing does not proceed. AI agents and external model providers do not receive the original identifiable documents or access to the identity-mapping vault.
+A dedicated server-side privacy pipeline identifies personal and sensitive information in the extracted text and replaces it with consistent, case-specific pseudonymous references. The relationship between each reference and the real identity is stored separately in a protected server-side vault. HAKI validates the pseudonymised material and presents it to the advocate, who checks the replacements and any remaining contextual clues, corrects issues and explicitly approves the material for AI processing. If validation or advocate approval is incomplete, external AI processing does not proceed.
+
+The five AI agents receive the approved pseudonymised text and the document/page references needed to ground their analysis. They do not receive the original identifiable files or access to the identity-mapping vault. The original records remain the authoritative evidence, available to the advocate through HAKI's controlled access and source-reference workflow.
 
 #### AI-Assisted Full Case Processing: Five Agents
 
 After the advocate has approved the pseudonymised material, HAKI moves into detailed case intelligence. The advocate initiates this stage through the dedicated **Full Case Processing** control in the advocate workspace.
 
-HAKI prepares case-scoped pseudonymisation and presents a privacy review. The advocate checks and approves or corrects the proposed pseudonymisation before external AI analytical processing begins.
+Five specialised AI agents then work on the approved pseudonymised text and its controlled document references:
 
-Five specialised AI agents then work on the approved pseudonymised case material:
-
-1. **Document Intelligence Agent** — examines case documents and extracts relevant information.
+1. **Document Intelligence Agent** — analyses the extracted, pseudonymised text to classify documents, identify their purpose and structure, organise relevant information, and locate important passages. It does not receive or independently open the original identifiable files. Text extraction and OCR happen earlier in HAKI's document-processing pipeline; this agent adds contextual understanding to that extracted content.
 2. **Evidence Analyst Agent** — analyses the evidence, its relevance and its relationship to the issues in the case.
 3. **Chronology and Contradiction Agent** — builds the case timeline and identifies inconsistencies, gaps and conflicting accounts.
 4. **Kenyan Legal Research Agent** — researches relevant Kenyan legislation, case law and legal principles.
